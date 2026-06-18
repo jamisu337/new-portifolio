@@ -1,0 +1,6 @@
+{
+  "name": "Personal Portfolio",
+  "description": "Minimalist interactive full-stack portfolio for developer and designer Jamisu Dev, featuring playable mini-apps and an AI assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
